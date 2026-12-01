@@ -1,0 +1,13 @@
+{
+  "name": "tooltrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TOOLTRACK - Hardware Rental Management System (MySQL + Express + React + Tailwind CSS)",
+  "scripts": {
+    "db:init": "npm --prefix backend run db:init",
+    "test:workflow": "npm --prefix backend run test:workflow",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

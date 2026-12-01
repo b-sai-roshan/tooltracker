@@ -1,0 +1,21 @@
+{
+  "name": "tooltrack-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "TOOLTRACK Hardware Rental Management System - Express + MySQL Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/scripts/initDb.js",
+    "test:workflow": "node src/scripts/testWorkflow.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "mysql2": "^3.11.5"
+  }
+}

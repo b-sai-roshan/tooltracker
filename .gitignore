@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Netlify local state
+.netlify/
+
+# Uploaded runtime files
+backend/uploads/customers/*
+backend/uploads/items/*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
