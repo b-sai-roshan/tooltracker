@@ -19,8 +19,14 @@
   force = true
 
 [[redirects]]
-  from = "/assets/*"
-  to = "https://tooltracker-d3g2.onrender.com/assets/:splat"
+  from = "/assets/avatars/*"
+  to = "https://tooltracker-d3g2.onrender.com/assets/avatars/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/assets/items/*"
+  to = "https://tooltracker-d3g2.onrender.com/assets/items/:splat"
   status = 200
   force = true
 
