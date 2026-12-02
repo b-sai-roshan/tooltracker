@@ -5,26 +5,24 @@
   command = "npm run build"
   publish = "dist"
 
-# After deploying your Express backend (e.g. on Render or Railway),
-# uncomment these three proxy rules and replace YOUR_BACKEND_URL with your backend domain:
-#
-# [[redirects]]
-#   from = "/api/*"
-#   to = "https://YOUR_BACKEND_URL/api/:splat"
-#   status = 200
-#   force = true
-#
-# [[redirects]]
-#   from = "/uploads/*"
-#   to = "https://YOUR_BACKEND_URL/uploads/:splat"
-#   status = 200
-#   force = true
-#
-# [[redirects]]
-#   from = "/assets/*"
-#   to = "https://YOUR_BACKEND_URL/assets/:splat"
-#   status = 200
-#   force = true
+# Proxy API and backend static assets to Render backend
+[[redirects]]
+  from = "/api/*"
+  to = "https://tooltracker-d3g2.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "https://tooltracker-d3g2.onrender.com/uploads/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/assets/*"
+  to = "https://tooltracker-d3g2.onrender.com/assets/:splat"
+  status = 200
+  force = true
 
 # SPA fallback for React Router
 [[redirects]]
